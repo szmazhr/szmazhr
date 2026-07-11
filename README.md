@@ -75,8 +75,11 @@
   <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/></a>
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/></a>
   <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/mongodb/mongodb-original.svg" alt="mongodb" width="40" height="40"/></a>
+  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="mssql" width="40" height="40"/></a>
+  <a href="https://www.sap.com/" target="_blank" rel="noreferrer noopener"><img src="https://cdn.simpleicons.org/sap" alt="sap" width="40" height="40"/></a>
   <a href="https://min.io/" target="_blank" rel="noreferrer noopener"><img src="https://cdn.simpleicons.org/minio" alt="minio" width="40" height="40"/></a>
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/></a>
+  <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/></a>
   <a href="https://coolify.io/" target="_blank" rel="noreferrer noopener"><img src="https://cdn.simpleicons.org/coolify" alt="coolify" width="40" height="40"/></a>
   <a href="https://portainer.io/" target="_blank" rel="noreferrer noopener"><img src="https://cdn.simpleicons.org/portainer" alt="portainer" width="40" height="40"/></a>
   <a href="https://nginx.org/" target="_blank" rel="noreferrer noopener"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/></a>
